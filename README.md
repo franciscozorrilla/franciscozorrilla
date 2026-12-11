@@ -10,7 +10,7 @@ I'm Francisco, a computational biologist building **AI/ML for metagenomics and m
 
 - 🧠 **Programming:** generative AI and coding agents; came up on bash, R, Python and MATLAB.
 - ⚙️ **Infra:** Snakemake workflows on HPC; GPU training and evaluation.
-- 🎓 **Background:** PhD with [Kiran Patil's group](https://www.mrc-tox.cam.ac.uk/research/research-groups/patil-group) @ the MRC Toxicology Unit, University of Cambridge (2024). Previously postdoc in the [Sunagawa Lab](https://micro.biol.ethz.ch/research/sunagawa.html) at ETH Zürich.
+- 🎓 **Background:** PhD in [Kiran Patil's group](https://www.mrc-tox.cam.ac.uk/research/research-groups/patil-group) @ the MRC Toxicology Unit, University of Cambridge (2024). Previously a postdoc in the [Sunagawa Lab](https://micro.biol.ethz.ch/research/sunagawa.html) at ETH Zürich.
 - 💼 Open to AI/ML research roles in industry (Zürich / remote).
 
 *Last updated: December 2026.*
